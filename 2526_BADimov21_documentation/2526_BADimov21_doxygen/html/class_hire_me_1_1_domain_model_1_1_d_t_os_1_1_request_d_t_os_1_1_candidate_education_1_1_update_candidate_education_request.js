@@ -1,0 +1,11 @@
+var class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request =
+[
+    [ "Degree", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a613567de23fbc6cbacb68bf0cb2536a7", null ],
+    [ "Description", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a8925ffa1814e2e7d54e30c71d07eb18d", null ],
+    [ "EndDate", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a2533b98c79962e23ec5c2df919d46b6c", null ],
+    [ "FieldOfStudy", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a19bb758accd9ade7038aa267268e87cc", null ],
+    [ "Id", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a0cce408283632e41bc2edacc669e4235", null ],
+    [ "Institution", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#af76dd0e45d0e5b06aa6c88fcfecc4768", null ],
+    [ "IsCurrentlyEnrolled", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#af3a69414cbca63eb6522def14897f443", null ],
+    [ "StartDate", "class_hire_me_1_1_domain_model_1_1_d_t_os_1_1_request_d_t_os_1_1_candidate_education_1_1_update_candidate_education_request.html#a88e5cd9b7a14801420dacbf967d6f239", null ]
+];
